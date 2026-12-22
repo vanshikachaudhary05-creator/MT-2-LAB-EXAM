@@ -1,0 +1,17 @@
+{
+  "name": "mt2-labexam",
+  "version": "1.0.0",
+  "description": "Student Record Management Application - MT2 Lab Examination Set E",
+  "main": "expressApp.js",
+  "type": "module",
+  "scripts": {
+    "start": "node expressApp.js",
+    "dev": "node --watch expressApp.js"
+  },
+  "keywords": ["nodejs", "express", "mongodb", "student-records"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
