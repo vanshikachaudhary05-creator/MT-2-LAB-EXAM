@@ -1,0 +1,3 @@
+Add your actual screenshots here as required by the exam PDF.
+Suggested captures: server, home page, about page, Postman GET/POST/PUT/DELETE,
+one error response, and MongoDB Q5-Q9 outputs.
